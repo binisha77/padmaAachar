@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/padmaAachar/static/css/main.caf734f5.css",
+    "main.js": "/padmaAachar/static/js/main.574b450e.js",
+    "static/media/about-background-image.png": "/padmaAachar/static/media/about-background-image.d0e45280dd69dec26ee6.png",
+    "static/media/kanya.jpg": "/padmaAachar/static/media/kanya.8c25df798b36b2cbc4fa.jpg",
+    "static/media/sovithaimage.png": "/padmaAachar/static/media/sovithaimage.e275e30a4a41d6218f06.png",
+    "static/media/Logo.svg": "/padmaAachar/static/media/Logo.e04f4319ea0059a833b1ca8d03810b60.svg",
+    "index.html": "/padmaAachar/index.html",
+    "main.caf734f5.css.map": "/padmaAachar/static/css/main.caf734f5.css.map",
+    "main.574b450e.js.map": "/padmaAachar/static/js/main.574b450e.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.caf734f5.css",
+    "static/js/main.574b450e.js"
+  ]
+}
